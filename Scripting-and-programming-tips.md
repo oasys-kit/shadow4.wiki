@@ -4,7 +4,10 @@ This contains some tips to help users writing scripts.
 
 This simulates the data in the angle.xx files in shadow3
 
-Create a Script attached at your element and write:
+Add a Script widget attached at your element and write:
+
+![image](https://github.com/user-attachments/assets/9608177d-e326-45ba-a3d9-bebacf2c8f35)
+
 
 ```
 import numpy
@@ -16,7 +19,7 @@ x = in_object_1.footprint.get_columns([1,2,3])
 v = in_object_1.footprint.get_columns([4,5,6])
 beamline_elements_list = in_object_1.beamline.get_beamline_elements()
 normal = beamline_elements_list[-1].get_optical_element().get_optical_surface_instance().get_normal(x)
-normal *= -1.0 # conoc surfaces return downwards normal
+normal *= -1.0 # conic surfaces return downwards normal
 print(x.shape, v.shape, normal.shape)
 
 #
